@@ -4,7 +4,8 @@ A simple mock interview web app built with Python. Pick a job role, difficulty, 
 
 
 
-Features
+Features:-
+
 Choose from multiple job roles (Python Developer, Java Developer, Web Developer, Software Developer)
 Technical, HR, or Mixed interview types
 Easy, Medium, or Hard difficulty levels
@@ -15,5 +16,6 @@ Final report with score summary
 
 
 Tech Stack:- 
+
 Python
 HTML, CSS, JavaScript
