@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InterviewBuddy</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            Interview<span>Buddy</span>
+        </div>
+
+        <a href="/setup" class="nav-btn">
+    Practice Now
+</a>
+
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="badge">
+                🚀 AI-Powered Interview Practice
+            </div>
+
+            <h1>
+                Master Your Interview
+                <span>Before the Real One.</span>
+            </h1>
+
+            <p>
+                Practice technical and HR interviews,
+                analyze your answers, and improve your
+                interview performance.
+            </p>
+
+           <a href="/setup" class="start-btn">
+    Start Interview →
+</a>
+
+        </div>
+
+
+        <!-- Interview Preview -->
+        <div class="preview-card">
+
+            <div class="card-header">
+                <span>InterviewBuddy</span>
+                <span class="status">● Live</span>
+            </div>
+
+            <div class="question-number">
+                Question 3 of 10
+            </div>
+
+            <h3>
+                What is Object-Oriented Programming?
+            </h3>
+
+            <div class="answer-box">
+                Explain your answer here...
+            </div>
+
+            <div class="score">
+                <div>
+                    <small>Previous Score</small>
+                    <strong>8.5/10</strong>
+                </div>
+
+                <div class="progress">
+                    <div></div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Features -->
+    <section class="features">
+
+        <h2>
+            Everything You Need to
+            <span>Prepare Better</span>
+        </h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <div class="icon">💻</div>
+
+                <h3>Technical Interviews</h3>
+
+                <p>
+                    Practice Java, Python, SQL,
+                    DSA and other technical questions.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="icon">🎤</div>
+
+                <h3>HR Interviews</h3>
+
+                <p>
+                    Practice common HR questions
+                    and improve your communication.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="icon">📊</div>
+
+                <h3>Performance Analysis</h3>
+
+                <p>
+                    Get scores, feedback and discover
+                    your weak areas.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

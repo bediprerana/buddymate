@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Interview Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        Interview<span>Buddy</span>
+    </div>
+
+</nav>
+
+
+<main class="feedback-container">
+
+    <div class="feedback-card">
+
+        <div class="feedback-icon">
+            🏆
+        </div>
+
+
+        <p class="feedback-label">
+            INTERVIEW COMPLETE
+        </p>
+
+
+        <!-- FIX: guard against division by zero if scores is ever empty -->
+        {% if scores %}
+            {% set average = (scores|sum) / (scores|length) %}
+        {% else %}
+            {% set average = 0 %}
+        {% endif %}
+
+
+        <h1>
+            {{ "%.1f"|format(average) }}/10
+        </h1>
+
+
+        <p class="feedback-message">
+
+            Great job, {{ role }}!
+
+            You completed the interview.
+
+        </p>
+
+
+        <div class="feedback-section">
+
+            <h3>
+                Question Scores
+            </h3>
+
+
+            <div class="keyword-container">
+
+                {% for score in scores %}
+
+                    <span class="keyword">
+
+                        Q{{ loop.index }}:
+                        {{ score }}/10
+
+                    </span>
+
+                {% endfor %}
+
+            </div>
+
+        </div>
+
+
+        <a href="/setup"
+           class="try-again">
+
+            Start New Interview →
+
+        </a>
+
+
+    </div>
+
+</main>
+
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+{
+  "Python Developer": {
+    "Technical": [
+      { "question": "What is the difference between a list and a tuple in Python?", "keywords": ["mutable", "immutable", "list", "tuple"], "difficulty": "Easy" },
+      { "question": "What is PEP8 and why does it matter?", "keywords": ["style guide", "readability", "convention"], "difficulty": "Easy" },
+      { "question": "Explain how Python's Global Interpreter Lock (GIL) works.", "keywords": ["gil", "thread", "lock", "concurrency"], "difficulty": "Medium" },
+      { "question": "What are Python decorators and why would you use one?", "keywords": ["decorator", "function", "wrapper"], "difficulty": "Medium" },
+      { "question": "How would you optimize a slow Python script?", "keywords": ["profiling", "algorithm", "complexity", "caching"], "difficulty": "Hard" },
+      { "question": "Explain how Python's garbage collection works.", "keywords": ["reference counting", "garbage collector", "memory", "cycle"], "difficulty": "Hard" }
+    ],
+    "HR": [
+      { "question": "Tell me about yourself.", "keywords": ["experience", "skills", "background", "strength"], "difficulty": "Easy" },
+      { "question": "Why do you want to work with us?", "keywords": ["company", "goals", "culture", "growth"], "difficulty": "Easy" },
+      { "question": "Describe a challenge you faced at work and how you solved it.", "keywords": ["challenge", "problem", "solution", "team"], "difficulty": "Medium" }
+    ]
+  },
+  "Java Developer": {
+    "Technical": [
+      { "question": "What is the difference between JDK, JRE, and JVM?", "keywords": ["jdk", "jre", "jvm", "compiler"], "difficulty": "Easy" },
+      { "question": "What is method overloading in Java?", "keywords": ["overloading", "same name", "parameters", "polymorphism"], "difficulty": "Easy" },
+      { "question": "Explain the concept of inheritance in Java.", "keywords": ["inheritance", "superclass", "subclass", "extends"], "difficulty": "Medium" },
+      { "question": "What is the difference between an interface and an abstract class?", "keywords": ["interface", "abstract class", "multiple inheritance", "implementation"], "difficulty": "Medium" },
+      { "question": "How does the Java Garbage Collector work?", "keywords": ["garbage collector", "heap", "memory", "generational"], "difficulty": "Hard" },
+      { "question": "Explain multithreading and synchronization in Java.", "keywords": ["thread", "synchronization", "lock", "concurrency"], "difficulty": "Hard" }
+    ],
+    "HR": [
+      { "question": "Tell me about yourself.", "keywords": ["experience", "skills", "background", "strength"], "difficulty": "Easy" },
+      { "question": "Why do you want to work with us?", "keywords": ["company", "goals", "culture", "growth"], "difficulty": "Easy" },
+      { "question": "Describe a challenge you faced at work and how you solved it.", "keywords": ["challenge", "problem", "solution", "team"], "difficulty": "Medium" }
+    ]
+  },
+  "Web Developer": {
+    "Technical": [
+      { "question": "What is the difference between HTML and HTML5?", "keywords": ["html5", "semantic", "new features", "tags"], "difficulty": "Easy" },
+      { "question": "What is the box model in CSS?", "keywords": ["margin", "border", "padding", "content"], "difficulty": "Easy" },
+      { "question": "What is the difference between == and === in JavaScript?", "keywords": ["equality", "type coercion", "strict", "comparison"], "difficulty": "Medium" },
+      { "question": "Explain how the DOM works.", "keywords": ["dom", "document object model", "tree", "nodes"], "difficulty": "Medium" },
+      { "question": "What is the difference between REST and GraphQL APIs?", "keywords": ["rest", "graphql", "endpoint", "query"], "difficulty": "Hard" },
+      { "question": "Explain how the event loop works in JavaScript.", "keywords": ["event loop", "call stack", "callback queue", "asynchronous"], "difficulty": "Hard" }
+    ],
+    "HR": [
+      { "question": "Tell me about yourself.", "keywords": ["experience", "skills", "background", "strength"], "difficulty": "Easy" },
+      { "question": "Why do you want to work with us?", "keywords": ["company", "goals", "culture", "growth"], "difficulty": "Easy" },
+      { "question": "Describe a challenge you faced at work and how you solved it.", "keywords": ["challenge", "problem", "solution", "team"], "difficulty": "Medium" }
+    ]
+  },
+  "Software Developer": {
+    "Technical": [
+      { "question": "What is Object-Oriented Programming?", "keywords": ["object", "class", "encapsulation", "inheritance", "polymorphism"], "difficulty": "Easy" },
+      { "question": "What is version control and why is it important?", "keywords": ["version control", "git", "collaboration", "history"], "difficulty": "Easy" },
+      { "question": "Explain the SOLID principles.", "keywords": ["solid", "single responsibility", "open closed", "dependency"], "difficulty": "Medium" },
+      { "question": "What is the difference between a stack and a queue?", "keywords": ["stack", "queue", "lifo", "fifo"], "difficulty": "Medium" },
+      { "question": "How would you design a scalable system for a high-traffic website?", "keywords": ["scalability", "load balancer", "caching", "database", "microservices"], "difficulty": "Hard" },
+      { "question": "Explain time complexity and give an example of an O(n log n) algorithm.", "keywords": ["time complexity", "big o", "algorithm", "sorting"], "difficulty": "Hard" }
+    ],
+    "HR": [
+      { "question": "Tell me about yourself.", "keywords": ["experience", "skills", "background", "strength"], "difficulty": "Easy" },
+      { "question": "Why do you want to work with us?", "keywords": ["company", "goals", "culture", "growth"], "difficulty": "Easy" },
+      { "question": "Describe a challenge you faced at work and how you solved it.", "keywords": ["challenge", "problem", "solution", "team"], "difficulty": "Medium" }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Feedback - InterviewBuddy</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        Interview<span>Buddy</span>
+    </div>
+
+</nav>
+
+
+<main class="feedback-container">
+
+    <div class="feedback-card">
+
+
+        <div class="feedback-icon">
+
+            {% if score >= 8 %}
+
+                🎉
+
+            {% elif score >= 5 %}
+
+                👍
+
+            {% else %}
+
+                💡
+
+            {% endif %}
+
+        </div>
+
+
+        <p class="feedback-label">
+            QUESTION {{ question_number }} ANALYSIS
+        </p>
+
+
+        <h1>
+            {{ score }}/10
+        </h1>
+
+
+        <p class="feedback-message">
+            {{ feedback }}
+        </p>
+
+
+        <div class="feedback-section">
+
+            <h3>
+                Matched Concepts
+            </h3>
+
+
+            {% if matched_keywords %}
+
+                <div class="keyword-container">
+
+                    {% for keyword in matched_keywords %}
+
+                        <span class="keyword">
+                            ✓ {{ keyword }}
+                        </span>
+
+                    {% endfor %}
+
+                </div>
+
+            {% else %}
+
+                <p class="no-keywords">
+                    No important concepts detected.
+                </p>
+
+            {% endif %}
+
+        </div>
+
+
+        <a href="/next-question"
+           class="try-again">
+
+            Next Question →
+
+        </a>
+
+
+    </div>
+
+</main>
+
+</body>
+
+</html>
